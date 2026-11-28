@@ -23,7 +23,7 @@ streamlit==1.29.0
 # torchvision==0.16.1
 
 # Utilities
-Pillow==10.1.0
+Pillow==13.0.0
 tqdm==4.66.1
 
 # Development Tools (Optional)
