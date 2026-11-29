@@ -15,7 +15,7 @@ matplotlib==3.8.2
 seaborn==0.13.0
 
 # Web Interface (Optional)
-streamlit==1.29.0
+streamlit==1.54.0
 
 # Deep Learning (Optional - for advanced features)
 # tensorflow==2.15.0
