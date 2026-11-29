@@ -24,7 +24,7 @@ streamlit==1.29.0
 
 # Utilities
 Pillow==13.0.0
-tqdm==4.66.1
+tqdm==4.66.3
 
 # Development Tools (Optional)
 # jupyter==1.0.0
